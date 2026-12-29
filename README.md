@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ocp_protocol للغة APL
 
 مكتبة ocp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ocp`.
